@@ -12,7 +12,7 @@ $balancemode split_one_chevs
 From here on, whenever you press the balance button it will use my algo to balance players. You can also see what is the current algo in a lobby by the lobby command: `$status`. You can see logs after a balance by the lobby command: `$explain`
 
 ## What does it do?
-One chevs will be evenly distributed across teams and also will be considered the worst players by the balancer. If there is an odd number of one chevs, then one team will have one less new player, but will have the lowest rated player to balance things.
+One chevs will be evenly distributed across teams and also will be considered the worst players by the balancer. If there is an odd number of one chevs, the team with the least amount of new players should have the worst rated player to balance things.
 
 Here you can see a sample balance comparing my balancer with the default balancer:
 https://github.com/beyond-all-reason/teiserver/pull/235#issuecomment-2054098017
