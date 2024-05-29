@@ -22,6 +22,8 @@ In order to understand this algo, it's important to understand the default algo 
 
 My algo also considers the highest OS to be the best player, with the exception of one chevs which it considers to be the worst players in the lobby. Another difference is that the team that gets to pick is decided differently. The team that gets to pick is the one with the least amount of players and only if tied do we use lowest team OS to be the tie breaker. This ensures that one chevs are distributed evenly amongst teams.
 
+It also handles negative match rating better since under Teifion's algo if a team drafted a negatively rated player that team would pick again.
+
 ## Does it support parties?
 No. In order to ensure even distribution of one chevs I could not support parties. However, in the future I plan to improve the code by making it call a balancer that does support parties when there are no one chevs in the lobby.
 
