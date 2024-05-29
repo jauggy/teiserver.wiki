@@ -1,5 +1,5 @@
 I created this balance mode because I was frustrated with games where new players (one chevs) would be distributed unevenly, creating lopsided games. 
-![1](https://github.com/jauggy/teiserver/assets/1305569/d565aea8-6de7-4431-b9c2-20dccfbf1a98)
+<img src="https://github.com/beyond-all-reason/teiserver/assets/1305569/c3b9bb36-75ee-405e-9a30-85407ca30ec0" width="300">
 
 ## How to run
 You need to be boss to enable it. Type these commands in lobby:
@@ -14,4 +14,10 @@ From here on, whenever you press the balance button it will use my algo to balan
 One chevs will be evenly distributed across teams. If there is an odd number of one chevs, then one team will have one less new player, but will have the lowest rated player to balance things.
 
 ## Details of the algo
+All players will be sorted by visible OS. Then all one chevs will be placed at the bottom of the list. The team with the lowest amount of players will pick first from this sorted player list. If there are multiple teams with the lowest player count, then the team with the lowest match rating picks.
 
+## Does it support parties?
+No. In order to ensure even distribution of one chevs I could not support parties. However, in the future I plan to improve the code by making it call a balancer that does support parties when there are no one chevs in the lobby.
+
+## Obvious flaws and future improvements
+This balancer treats one chevs as the worst players in the lobby. However, two chevs are treated the same as the default balancer. They might be overrated as they have not yet had enough games to calibrate. As an improvement I plan to implement provisional ratings, borrowing ideas from [MatchPoker](https://matchpoker.com/the-app/ifmp-ratings). They also use OpenSkill but give new players a provisional rating that starts at 0 and converges to their true rating over the course of 30 matches. We can do similarly with chevron hours. Start players with a provisional rating of 0 that converges to their true rating once they hit 3 chevs.
