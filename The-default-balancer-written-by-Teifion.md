@@ -2,7 +2,7 @@ The default balancer acts like a draft. It doesn't actually try to make teams eq
 
 For example imagine in a lobby we have OS numbers:
 
-40,30,20,20,15,15
+> 40,30,20,20,15,15
 
 We can balance perfectly such that
 
