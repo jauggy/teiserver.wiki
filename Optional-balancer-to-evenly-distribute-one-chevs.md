@@ -14,6 +14,9 @@ From here on, whenever you press the balance button it will use my algo to balan
 ## What does it do?
 One chevs will be evenly distributed across teams and also will be considered the worst players by the balancer. If there is an odd number of one chevs, then one team will have one less new player, but will have the lowest rated player to balance things.
 
+Here you can see a sample balance comparing my balancer with the default balancer:
+https://github.com/beyond-all-reason/teiserver/pull/235#issuecomment-2054098017
+
 ## Details of the algo
 The algo works like a draft where the captain considers one chevs to be the worst players in the lobby.
 > All players will be sorted by visible OS. Then all one chevs will be placed at the bottom of the list. The team with the lowest amount of players will pick first from this sorted player list. If there are multiple teams with the lowest player count, then the team with the lowest match rating picks.
