@@ -10,7 +10,7 @@ We can balance perfectly such that
 
 > Team 2: 30,20,20 = 70 team OS
 
-But that's not how it works. Teifion's draft means that the team with the lowest total OS gets to pick a player from a sorted pick list. The pick list is sorted by OS. With Teifion's drafting it will become:
+But that's not how it works. Teifion's draft means that the team with the lowest total OS gets to pick a player from a sorted pick list. The pick list is sorted by OS descending. With Teifion's drafting it will become:
 
 > Team 1: 40, 20, 15 = 75
 
