@@ -1,4 +1,5 @@
 I created this balance mode because I was frustrated with games where new players (one chevs) would be distributed unevenly, creating lopsided games. 
+
 <img src="https://github.com/beyond-all-reason/teiserver/assets/1305569/c3b9bb36-75ee-405e-9a30-85407ca30ec0" width="300">
 
 ## How to run
