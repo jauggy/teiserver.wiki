@@ -15,7 +15,8 @@ From here on, whenever you press the balance button it will use my algo to balan
 One chevs will be evenly distributed across teams. If there is an odd number of one chevs, then one team will have one less new player, but will have the lowest rated player to balance things.
 
 ## Details of the algo
-All players will be sorted by visible OS. Then all one chevs will be placed at the bottom of the list. The team with the lowest amount of players will pick first from this sorted player list. If there are multiple teams with the lowest player count, then the team with the lowest match rating picks.
+The algo works like a draft where the captain considers one chevs to be the worst players in the lobby.
+> All players will be sorted by visible OS. Then all one chevs will be placed at the bottom of the list. The team with the lowest amount of players will pick first from this sorted player list. If there are multiple teams with the lowest player count, then the team with the lowest match rating picks.
 
 ## Does it support parties?
 No. In order to ensure even distribution of one chevs I could not support parties. However, in the future I plan to improve the code by making it call a balancer that does support parties when there are no one chevs in the lobby.
