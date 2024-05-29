@@ -18,8 +18,9 @@ Here you can see a sample balance comparing my balancer with the default balance
 https://github.com/beyond-all-reason/teiserver/pull/235#issuecomment-2054098017
 
 ## Details of the algo
-The algo works like a draft where the captain considers one chevs to be the worst players in the lobby.
-> All players will be sorted by visible OS. Then all one chevs will be placed at the bottom of the list. The team with the lowest amount of players will pick first from this sorted player list. If there are multiple teams with the lowest player count, then the team with the lowest match rating picks.
+In order to understand this algo, it's important to understand the default algo written by Teifion. Teifion's algo works like a draft. The team with the lowest total OS gets to pick from the list of unpicked players. It will simply consider the person with the highest OS to be the best player and choose that one.
+
+My algo also considers the highest OS to be the best player, with the exception of one chevs which it considers to be the worst players in the lobby. Another difference is that the team that gets to pick is decided differently. The team that gets to pick is the one with the least amount of players and only if tied do we use lowest team OS to be the tie breaker. This ensures that one chevs are distributed evenly amongst teams.
 
 ## Does it support parties?
 No. In order to ensure even distribution of one chevs I could not support parties. However, in the future I plan to improve the code by making it call a balancer that does support parties when there are no one chevs in the lobby.
