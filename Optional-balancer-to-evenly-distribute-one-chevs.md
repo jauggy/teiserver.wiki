@@ -11,11 +11,8 @@ $balancemode split_one_chevs
 
 From here on, whenever you press the balance button it will use my algo to balance players. You can also see what is the current algo in a lobby by the lobby command: `$status`. You can see logs after a balance by the lobby command: `$explain`
 
-## What does it do?
-One chevs will be evenly distributed across teams and also will be considered the worst players by the balancer. If there is an odd number of one chevs, the team with the least amount of one chevs should have the worst rated player to balance things.
-
-Here you can see a sample balance comparing my balancer with the default balancer:
-https://github.com/beyond-all-reason/teiserver/pull/235#issuecomment-2054098017
+## How do I know if it worked?
+Visually the lobby won't appear any different. However, after you press balance, use lobby command: `$explain` to see the logs. Check to see that the one chevs were drafted last.
 
 ## Details of the algo
 In order to understand this algo, it's important to understand the default algo written by Teifion. Teifion's algo works like a draft. The team with the lowest total OS gets to pick from the list of unpicked players. It will simply consider the person with the highest OS to be the best player and choose that one.
