@@ -9,7 +9,9 @@ You need to be boss to enable it. Type these commands in lobby:
 $balancemode split_one_chevs
 ```
 
-From here on, whenever you press the balance button it will use my algo to balance players. You can also see what is the current algo in a lobby by the lobby command: `$status`. You can see logs after a balance by the lobby command: `$explain`
+From here on, whenever you press the balance button it will use my algo to balance players. You can also see what is the current algo in a lobby by the lobby command: `$status`. You can see logs after a balance by the lobby command: `$explain`.
+
+Even if you unboss my balancer will remain. It will only reset to default when everyone leaves the lobby.
 
 ## How do I know if it worked?
 Visually the lobby won't appear any different. However, after you press balance, use lobby command: `$explain` to see the logs. Check to see that the one chevs were drafted last.
