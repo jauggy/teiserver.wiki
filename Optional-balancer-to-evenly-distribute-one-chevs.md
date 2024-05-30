@@ -26,3 +26,12 @@ No. In order to ensure even distribution of one chevs I could not support partie
 
 ## Obvious flaws and future improvements
 This balancer treats one chevs as the worst players in the lobby. However, two chevs are treated the same as the default balancer. They might be overrated as they have not yet had enough games to calibrate. As an improvement I plan to implement provisional ratings, borrowing ideas from [MatchPoker](https://matchpoker.com/the-app/ifmp-ratings). They also use OpenSkill but give new players a provisional rating that starts at 0 and converges to their true rating over the course of 30 matches. We don't have number of matches stored in any of our tables so it would require an expensive calculation going through the match history table. Instead, we can use chevron hours (playtime + 50% spectime) which we do store in a table. Start players with a provisional rating of 0 that converges to their true rating once they hit 3 chevs.
+
+```
+chevron_hours = 0.5 * spec_hours + playtime_hours
+adjusted_rating = min(1, chevron_hours/20) * match_rating
+```
+When your team picks it will use these criteria to select the best player
+
+1. Never choose one chevs if possible.
+2. Higher adjused_rating is better.
