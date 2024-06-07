@@ -23,6 +23,9 @@ My algo also considers the highest OS to be the best player, with the exception 
 
 It also handles negative match rating better since under Teifion's algo if a team drafted a negatively rated player that team would pick again.
 
+## Testing the algo using past replays
+https://balance-algo-web.web.app/
+
 ## Does it support parties?
 No. In order to ensure even distribution of one chevs I could not support parties. However, in the future I plan to improve the code by making it call a balancer that does support parties when there are no one chevs in the lobby.
 
@@ -38,3 +41,4 @@ When your team picks it will use these criteria to select the best player
 
 1. Never choose one chevs if possible.
 2. Higher adjused_rating is better.
+
