@@ -41,4 +41,6 @@ adjusted_rating = min(1, chevron_hours/target_chevron_hours ) * match_rating
 1. It requires a lot more code changes because we currently don't store number of matches in any tables. We would need to add a new column to one of our existing tables.
 2. There is no visual indicator of number of matches. Typically with games that give a provisional rating, there is a visual indicator that someone is on their provisional rating. We do have a visual indicator of chevron hours and we have well identified changes to this visual indicator as players meet certain thresholds.
 
+## Sample Output
 
+![1](https://github.com/jauggy/teiserver/assets/1305569/9909ffb0-5aa5-4d6e-a4c6-6dba9f834013)
