@@ -28,7 +28,7 @@ Which team that gets to pick is also determined slightly differently than Teifio
 ## Does it support parties?
 No. In order to ensure even distribution of one chevs I could not support parties. However, in the future I plan to improve the code by making it call a balancer that does support parties when there are no one chevs in the lobby.
 
-## Details of adjusted rating
+## Details of Adjusted Rating
 ```
 target_chevron_hours = 15 #The amount of chevron hours to hit 3 chevs
 chevron_hours = 0.5 * spec_hours + playtime_hours
