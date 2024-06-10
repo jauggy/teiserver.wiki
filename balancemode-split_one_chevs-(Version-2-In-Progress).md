@@ -36,7 +36,7 @@ adjusted_rating = min(1, chevron_hours/target_chevron_hours ) * match_rating
 ```
 
 ## Why use chevron_hours instead of number of matches?
-Using number of matches instead of chevron_hours makes sense. However I didn't use it for the following reasons:
+As an example, [MatchPoker (archived)](https://web.archive.org/web/20231202110207/https://matchpoker.com/the-app/ifmp-ratings) uses the OpenSkill library. They give new players a provisional rating which starts at 0 then converges towards their true rating over the course of 30 matches. Using number of matches instead of chevron_hours makes sense. However I didn't use it for the following reasons:
 
 1. It requires a lot more code changes because we currently don't store number of matches in any tables. We would need to add a new column to one of our existing tables.
 2. There is no visual indicator of number of matches. Typically with games that give a provisional rating, there is a visual indicator that someone is on their provisional rating. We do have a visual indicator of chevron hours and we have well identified changes to this visual indicator as players meet certain thresholds.
