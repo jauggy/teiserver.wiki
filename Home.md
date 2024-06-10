@@ -1,1 +1,1 @@
-This is a forked repo of Beyond All Reason's Teiserver
+This is a forked repo of Beyond All Reason's Teiserver. See menu to the right.
