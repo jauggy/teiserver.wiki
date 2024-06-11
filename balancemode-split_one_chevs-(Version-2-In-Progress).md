@@ -46,7 +46,7 @@ Then further down there is this relevant information:
 
 However, due to number of matches being difficult to code for, my Adjusted Rating uses chevron hours to act as a proxy for number of matches.
 
-## Why use chevron_hours instead of number of matches?
+## Why use chevron hours instead of number of matches?
 I used chevron hours instead of number of matches for the following reasons:
 
 1. It requires a lot more code changes because we currently don't store number of matches in any tables. We would need to add a new column to one of our existing tables and have a function to update this column as matches are played.
