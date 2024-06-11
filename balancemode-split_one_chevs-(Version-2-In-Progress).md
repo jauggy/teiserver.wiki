@@ -21,7 +21,7 @@ In order to understand this algo, it's important to understand the default algo 
 
 My algo is also a draft. When it's your team's turn to pick, your team will try and pick a player based on these two criteria:
 1. Avoid one chevs if possible
-2. Higher Adjusted Rating is better. A player's Adjusted Rating starts at 0 then converges towards OS (their true match rating) over time. Once a player gets three chevrons, Adjusted Rating just equals OS.
+2. Higher Adjusted Rating is better. A player's Adjusted Rating starts at 0 then converges towards OS (their true match rating) over time. Once a player hits three chevrons, their Adjusted Rating just equals OS.
 
 Which team that gets to pick is also determined slightly differently than Teifion's algo: The team that gets to pick is the one with the least amount of players and only if tied do we use lowest team OS to be the tie breaker. This ensures that one chevs are distributed evenly amongst teams.
 
