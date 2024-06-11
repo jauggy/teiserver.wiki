@@ -26,7 +26,7 @@ My algo is also a draft. When it's your team's turn to pick, your team will try 
 Which team that gets to pick is also determined slightly differently than Teifion's algo: The team that gets to pick is the one with the least amount of players and only if tied do we use lowest team OS to be the tie breaker. This ensures that one chevs are distributed evenly amongst teams.
 
 ## Does it support parties?
-No. In order to ensure even distribution of one chevs I could not support parties. However, in the future I plan to improve the code by making it call a balancer that does support parties when there are no one chevs in the lobby.
+No. In order to ensure even distribution of one chevs I could not support parties. However, in the future I plan to improve the code by making it call a balancer that does support parties when there are less than two 1Chevs in the lobby.
 
 ## Details of Adjusted Rating
 ```
