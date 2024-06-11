@@ -43,6 +43,11 @@ As an example, [MatchPoker (archived)](https://web.archive.org/web/2023120211020
 
 Long term we could move towards using number of matches so long as we can visually indicate to the user when they have transitioned from using a provisional rating to their true match rating.
 
+Using uncertainty as a proxy for number of matches also has similar challenges. 
+1. There's no easy way to map uncertainty to number of matches. The amount uncertainty changes each match depends on tau (which can be changed) and other factors like team size and the uncertainty of other players.
+2. Your uncertainty doesn't change for all game modes even though there's lots of relevance between modes. Starting you at 0 at Team FFA doesn't make sense if you're an expert in Team games or FFA games.
+3. There's no visual indicator when a player reaches relevant uncertainty thresholds.
+
 ## Sample Output
 
 ![1](https://github.com/jauggy/teiserver/assets/1305569/9909ffb0-5aa5-4d6e-a4c6-6dba9f834013)
