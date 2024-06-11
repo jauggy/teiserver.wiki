@@ -14,7 +14,7 @@ From here on, whenever you press the balance button it will use my algo to balan
 Even if you unboss my balancer will remain. It will only reset to default when everyone leaves the lobby.
 
 ## How do I know if it worked?
-Visually the lobby won't appear any different. However, after you press balance, use lobby command: `$explain` to see the logs. Check to see that the one chevs were drafted last. It will look similar to the second picture [this comment](https://github.com/beyond-all-reason/teiserver/pull/235#issuecomment-2054098017).
+Visually the lobby won't appear any different. However, after you press balance, use lobby command: `$explain` to see the logs. Check to see that the one chevs were drafted last.
 
 ## Details of the algo
 In order to understand this algo, it's important to understand the default algo written by Teifion. Teifion's algo works like a draft. The team with the lowest total OS gets to pick from the list of unpicked players. It will simply consider the person with the highest OS to be the best player and choose that one.
