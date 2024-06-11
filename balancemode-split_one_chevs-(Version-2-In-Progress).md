@@ -54,6 +54,8 @@ I used chevron hours instead of number of matches for the following reasons:
 
 Long term we could move towards using number of matches so long as we can visually indicate to the user when they have transitioned from using a provisional rating to their true match rating.
 
+## Why not use uncertainty as a proxy for number of matches?
+
 Using uncertainty as a proxy for number of matches also has similar challenges. 
 1. There's no easy way to map uncertainty to number of matches. The amount uncertainty changes each match depends on tau (which can be changed) and other factors like team size and the uncertainty of other players.
 2. Your uncertainty doesn't change for all game modes even though there's lots of relevance between modes. Starting you at 0 for Team FFA doesn't make sense if you're an expert in Team games or FFA games.
