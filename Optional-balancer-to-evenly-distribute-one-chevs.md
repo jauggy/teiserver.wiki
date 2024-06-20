@@ -32,5 +32,5 @@ No. In order to ensure even distribution of one chevs I could not support partie
 ## Obvious flaws and future improvements
 This balancer treats one chevs as the worst players in the lobby. However, two chevs are treated the same as the default balancer. They might be overrated as they have not yet had enough games to calibrate. 
 
-Further improvements are coming in version 2.
+Further improvements are coming in [Version 2](https://github.com/jauggy/teiserver/wiki/Balancemode-split_one_chevs-v2).
 
