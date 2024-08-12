@@ -9,7 +9,7 @@ In a lobby use this command
 ```
 !balancealgorithm split_noobs
 ```
-Press the balance button. Visually you cannot tell what algorithm is being used so to look at logs use:
+Now the algorithm will be used whenever you press the balance button. Visually you cannot tell what algorithm is being used so to look at logs use:
 ```
 $explain
 ```
