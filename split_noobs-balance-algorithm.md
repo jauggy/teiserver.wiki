@@ -44,9 +44,9 @@ There's no need to use brute force. Just do a normal draft. Teams will prefer ex
 # brute_force algo
 This algorithm only supports two teams. It will go through each and every combination of possible teams and give each combination a score.
 
-Score = team rating diff penalty + broken party penalty
-Broken party penalty = num broken parties * party importance
-party importance = 7
+* Score = team rating diff penalty + broken party penalty
+* Broken party penalty = num broken parties * party importance
+* party importance = 7
 
 It will then pick the combination with the lowest score.
 
