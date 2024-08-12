@@ -6,7 +6,7 @@ I created this balance mode because I was frustrated with games where new player
 You need to be boss to enable it. Type these commands in lobby:
 ```
 !boss <yourname>
-$balancemode split_one_chevs
+!balancealgorithm split_one_chevs
 ```
 
 From here on, whenever you press the balance button it will use my algo to balance players. You can also see what is the current algo in a lobby by the lobby command: `$status`. You can see logs after a balance by the lobby command: `$explain`.
