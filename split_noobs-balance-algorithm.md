@@ -1,0 +1,55 @@
+## Context
+Balance algorithm `split_noobs` does the following:
+- Spreads noobs across teams and deprioritises them
+- Supports parties
+- Long term it can replace `split_one_chevs` algo as that algo is similar but doesn't support parties
+
+## How to use
+In a lobby use this command
+```
+!balancealgorithm split_noobs
+```
+Press the balance button. Visually you cannot tell what algorithm is being used so to look at logs use:
+```
+$explain
+```
+
+You can also check the current balance algorithm in a lobby by:
+```
+$status
+```
+
+# split_noobs algo
+This algo only supports two teams. It will call Teifion's algo for FFA. 
+
+First, separate the players into two types
+
+**Noobs**: Anyone not in party AND either 
+ - High uncertainty. (High uncertainty means at least 6.65. The lowest uncertainty one chev has roughly that uncertainty.)
+ - 0 match rating
+
+**Experienced**: Everyone else
+
+Then behaviour will depend on the following uses cases:
+
+### If there are parties
+  The top 14 experienced players are fed into the brute force algorithm to find the best two team combination. To determine the top 14, we prefer players in parties, then prefer higher rating. The brute force algo will try and keep parties together and keep both team ratings close.
+
+  Next the teams will draft the remaining experienced players preferring higher rating. Then the teams will draft the noobs
+  preferring higher rank and lower uncertainty.
+
+### If there are no parties
+There's no need to use brute force. Just do a normal draft. Teams will prefer experienced players with high rating. If there are no more experienced players, prefer high rank and low uncertainty; this is because we don't trust the rating of new players.
+
+# brute_force algo
+This algorithm only supports two teams. It will call Teifion's algo for FFA. It will go through each and every combination of possible teams and give each combination a score.
+
+Score = team rating diff penalty + broken party penalty
+Broken party penalty = num broken parties * broken party multiplier
+broken party multiplier = 7
+
+It will then pick the combination with the lowest score.
+
+It takes 5ms to run 7v7 but 20-40ms to run 8v8
+
+
