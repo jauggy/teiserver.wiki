@@ -39,17 +39,17 @@ Then behaviour will depend on the following uses cases:
   preferring higher rank and lower uncertainty.
 
 ### If there are no parties
-There's no need to use brute force. Just do a normal draft. Teams will prefer experienced players with high rating. If there are no more experienced players, prefer high rank and low uncertainty; this is because we don't trust the rating of new players.
+There's no need to use brute force. Just do a normal draft. Teams will prefer experienced players with high rating. If there are no more experienced players, pick noobs based on higher rank and then lower uncertainty if tied. 
 
 # brute_force algo
-This algorithm only supports two teams. It will call Teifion's algo for FFA. It will go through each and every combination of possible teams and give each combination a score.
+This algorithm only supports two teams. It will go through each and every combination of possible teams and give each combination a score.
 
 Score = team rating diff penalty + broken party penalty
-Broken party penalty = num broken parties * broken party multiplier
-broken party multiplier = 7
+Broken party penalty = num broken parties * party importance
+party importance = 7
 
 It will then pick the combination with the lowest score.
 
-It takes 5ms to run 7v7 but 20-40ms to run 8v8
+It takes 5ms to run 7v7 but 20-40ms to run 8v8. Because of that, it is advised to only feed into it no more than 14 players.
 
 
