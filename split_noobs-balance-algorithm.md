@@ -45,6 +45,7 @@ There's no need to use brute force. Just do a normal draft. Teams will prefer ex
 This algorithm only supports two teams. It will go through each and every combination of possible teams and give each combination a score.
 
 * Score = team rating diff penalty + broken party penalty
+* Team rating diff penalty = ABS(sum of rating of players in Team 1 - sum of rating of players in Team 2)
 * Broken party penalty = num broken parties * party importance
 * party importance = 7
 
