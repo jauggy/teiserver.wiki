@@ -48,7 +48,7 @@ This algorithm only supports two teams. It will go through each and every combin
 * Broken party penalty = num broken parties * party importance
 * party importance = 7
 
-It will then pick the combination with the lowest score. With party importance of 7, this means if it can choose teams where difference is 0 and parties broken, or team where difference is 6.9 and parties kept, it will choose the latter.
+It will then pick the combination with the lowest score. With party importance of 7, this means if it can choose teams where difference is 0 and parties broken, or teams where difference is 6.9 and parties kept, it will choose the latter.
 
 It takes 5ms to run 7v7 but 20-40ms to run 8v8. Because of that, it is advised to only feed into it no more than 14 players.
 
