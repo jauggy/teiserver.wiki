@@ -18,7 +18,7 @@ You can also check the current balance algorithm in a lobby by:
 $status
 ```
 
-# split_noobs algo
+# split_noobs algorithm
 This algo only supports two teams. It will call Teifion's algo for FFA. 
 
 First, separate the players into two types
@@ -40,7 +40,7 @@ Then behaviour will depend on the following uses cases:
 ### If there are no parties
 There's no need to use brute force. Just do a normal draft. Teams will prefer experienced players with higher rating. If there are no more experienced players, pick noobs based on higher rank and then lower uncertainty if tied for rank. 
 
-# brute_force algo
+# brute_force algorithm
 This algorithm only supports two teams. It will go through each and every combination of possible teams and give each combination a score.
 
 * Score = team rating diff penalty + broken party penalty
