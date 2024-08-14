@@ -53,4 +53,13 @@ It will then pick the combination with the lowest score.
 
 It takes 5ms to run 7v7 but 20-40ms to run 8v8. Because of that, it is advised to only feed into it no more than 14 players.
 
+# Comparisons to Teifion's algorithm (loser_picks)
+Parties are less likely to broken with my algorithm. However, if your goal is fairness, you should use the default algorithm created by Teifion instead. Teifion's algorithm tries to create counter parties whereas mine doesn't. So if you have an OP party and Teifion's algorithm cannot create a similar OP party, it splits the OP party up. My algorithm will not split them.
 
+Example:
+Party = [50,50]
+Team 1: 50, 50, 1, 1
+Team 2: 26, 26, 25, 25
+
+My algorithm will allow this as parties are kept and team rating diff = 0.
+Teifion's algo will try and create a two-player counter party with mean of 50; it cannot find it, and therefore splits the 50,50 party up. The best counter party it can create will have a mean of 26 which is too far.
