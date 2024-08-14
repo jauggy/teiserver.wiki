@@ -57,6 +57,7 @@ It takes 5ms to run 7v7 but 20-40ms to run 8v8. Because of that, it is advised t
 Parties are less likely to broken with my algorithm. However, if your goal is fairness, you should use the default algorithm created by Teifion instead. Teifion's algorithm tries to create counter parties whereas mine doesn't. So if you have an OP party and Teifion's algorithm cannot create a similar OP party, it splits the OP party up. My algorithm will not split them.
 
 Example:
+
 Party = [50,50]
 
 Team 1: 50, 50, 1, 1
