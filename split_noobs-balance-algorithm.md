@@ -58,7 +58,9 @@ Parties are less likely to broken with my algorithm. However, if your goal is fa
 
 Example:
 Party = [50,50]
+
 Team 1: 50, 50, 1, 1
+
 Team 2: 26, 26, 25, 25
 
 My algorithm will allow this as parties are kept and team rating diff = 0.
