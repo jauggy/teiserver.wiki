@@ -1,6 +1,6 @@
 ## Context
 Balance algorithm `split_noobs` does the following:
-- Spreads noobs across teams and deprioritises them. Your team will always draft noobs last. Noobs are players with no party and either high uncertainty or 0 rating.
+- Spreads noobs evenly across teams and deprioritises them. Your team will always draft noobs last. Noobs are players with no party and either high uncertainty or 0 rating.
 - Supports parties.
 
 ## How to use
