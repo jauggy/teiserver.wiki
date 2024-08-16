@@ -64,7 +64,7 @@ Team 1: 50, 50, 1, 1
 Team 2: 26, 26, 25, 25
 
 My algorithm will allow this as parties are kept and team rating diff = 0.
-Teifion's algo will try and create a two-player counter party with mean close to 50; it cannot find it, and therefore splits the 50,50 party up. The best counter party it can create will have a mean of 26 which is too far (it allows a mean diff of 5).
+Teifion's algo will try and create a two-player party to counter the [50,50] party. The counter party needs to have a mean close to 50; it cannot find it, and therefore splits the [50,50] party up. The best counter party it can create will have a mean of 26 which is too far (it allows a mean diff of 5).
 
 # Future enhancements
 The only way to tell what balance algorithm is being used in a lobby is by using `$status` or `$explain`. I might add something to the welcome message to inform players when the default algorithm is not being used.
