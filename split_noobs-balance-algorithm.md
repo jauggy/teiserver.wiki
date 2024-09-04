@@ -35,7 +35,7 @@ Then behaviour will depend on the following uses cases:
   The top 14 experienced players are fed into the brute force algorithm (see below) to find the best two team combination. To determine the top 14, we prefer players in parties, then prefer higher rating. The brute force algorithm will try and keep parties together and keep both team ratings close.
 
   Next the teams will draft the remaining experienced players preferring higher rating. Then the teams will draft the noobs
-  preferring higher rank and then lower uncertainty if tied for rank.
+  preferring higher rank and then lower uncertainty if tied for rank. The picking team is the team with the least amount of players; if tied, the team with the lowest team rating is the picking team.
 
 ### If there are no parties
 There's no need to use brute force. Just do a normal draft. Teams will prefer experienced players with higher rating. If there are no more experienced players, pick noobs based on higher rank and then lower uncertainty if tied for rank.  The picking team is the team with the least amount of players; if tied, the team with the lowest team rating is the picking team.
