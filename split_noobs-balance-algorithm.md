@@ -35,7 +35,15 @@ Then behaviour will depend on the following uses cases:
   The top 14 experienced players are fed into the brute force algorithm (see below) to find the best two team combination. To determine the top 14, we prefer players in parties, then prefer higher rating. The brute force algorithm will try and keep parties together and keep both team ratings close.
 
   Next the teams will draft the remaining experienced players preferring higher rating. Then the teams will draft the noobs
-  preferring higher rank and then lower uncertainty if tied for rank. The picking team is the team with the least amount of players; if tied, the team with the lowest team rating is the picking team.
+  preferring higher rank and then lower uncertainty if tied for rank.
+
+#### Pick priority
+When drafting players, the picking team is the team with the least amount of players. If tied, the team with the lowest of 
+```
+(team rating + captain rating) 
+```
+
+is the picking team. We add the captain's rating to increase the chance that worst captain gets pick priority.
 
 ### If there are no parties
 There's no need to use brute force. Just do a normal draft. Teams will prefer experienced players with higher rating. If there are no more experienced players, pick noobs based on higher rank and then lower uncertainty if tied for rank.  The picking team is the team with the least amount of players; if tied, the team with the lowest team rating is the picking team.
@@ -65,6 +73,3 @@ Team 2: 26, 26, 25, 25
 
 My algorithm will allow this as parties are kept and team rating diff = 0.
 Teifion's algo will try and create a two-player party to counter the [50,50] party. The counter party needs to have a mean close to 50; it cannot find it, and therefore splits the [50,50] party up. The best counter party it can create will have a mean of 26 which is too far (it allows a mean diff of 5).
-
-# Future enhancements
-The only way to tell what balance algorithm is being used in a lobby is by using `$status` or `$explain`. I might add something to the welcome message to inform players when the default algorithm is not being used.
