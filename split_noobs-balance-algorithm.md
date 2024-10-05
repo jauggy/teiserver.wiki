@@ -6,9 +6,9 @@ Balance algorithm `split_noobs` does the following:
 ## How to use
 In a lobby use this command
 ```
-!balancealgorithm split_noobs
+!balancealgorithm auto
 ```
-Now the algorithm will be used whenever you press the balance button. Visually you cannot tell what algorithm is being used so to look at logs use:
+Now the split_noobs algorithm will be used whenever there is at least one high uncertainty player in the lobby. Visually you cannot tell what algorithm is being used so to look at logs use:
 ```
 $explain
 ```
