@@ -24,3 +24,4 @@ The default algorithm created by Teifion is called `loser_picks`. Mine is called
 The lobby will be balanced pretending that the newish players don't exist. Then teams will draft remaining newish players preferring higher chevrons and lower uncertainty. Under this algorithm, newish players are free. With Teifion's algorithm, new players cost your team 17 points. Adding up the ratings of players in a team under my algorithm may give strange results since the rating of newish players are not trusted. Newish players are determined by uncertainty. It's possible to be 3chev and have high uncertainty since you can gain chevrons from PvE or spectating.
 
 # Details of the algorithm
+You don't have to read this, but if you really want: https://github.com/jauggy/teiserver/wiki/split_noobs-algorithm-in-detail
