@@ -12,6 +12,7 @@ Now the split_noobs algorithm will be used whenever there is at least one high u
 ```
 $explain
 ```
+This will also tell you which players in the lobby is considered a "noob".
 
 You can also check the current balance algorithm in a lobby by:
 ```
