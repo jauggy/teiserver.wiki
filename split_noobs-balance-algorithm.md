@@ -18,6 +18,8 @@ You can also check the current balance algorithm in a lobby by:
 $status
 ```
 
+The default algorithm created by Teifion is called `loser_picks`. Mine is called `auto` or `split_noobs` (old version).
+
 # High level summary of the algorithm
 The lobby will be balanced pretending that the newish players don't exist. Then teams will draft remaining newish players preferring higher chevrons and lower uncertainty. Under this algorithm, newish players are free. With Teifion's algorithm, new players cost your team 17 points. Adding up the ratings of players in a team under my algorithm may give strange results since the rating of newish players are not trusted. Newish players are determined by uncertainty. It's possible to be 3chev and have high uncertainty since you can gain chevrons from PvE or spectating.
 
