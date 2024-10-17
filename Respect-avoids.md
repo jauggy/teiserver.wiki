@@ -1,19 +1,33 @@
 # How to test
+You need to be boss. In the future this algorithm will be voteable.
 ```
 $balancealgorithm respect_avoids
 ```
-
 After balancing use `$explain` to view logs. If the broken avoid penalty is 0, it means that all avoids considered were respected.
 
 There is a limit to the number of avoids that will be considered. See below.
 
-# Per lobby avoid limits
+## Per lobby avoid limits
 7v7 or more: The algo will pull the 7 oldest avoids from the database (that are relevant to this lobby - avoids related to people who are not in lobby do not count). However, for every two players in parties, the number avoids pulled will be reduced by one to a minimum of 1.
 
 6v6 or less: No lobby limit (but there will still be per player avoid limits)
 
-# Per player avoid limits
+## Per player avoid limits
 When pulling avoids from the database, only your oldest two avoids containing relevant players in the lobby will be pulled.
 
-# Recent avoids are ignored
+## Recent avoids are ignored
 Avoids that are not older than 2 hours will be ignored to prevent people trying to manipulate balance in real time.
+
+## Newish players have avoid immunity
+Newish players (high uncertainty) are avoid immune. Newish players will be evenly distributed across teams and to guarantee this, avoids will have no effect on them. 
+
+## Won't people gain advantage by avoiding 0-rated players?
+No. Imagine a lobby with the following players
+55, 0, 25, 25, 10, 10
+
+Assume you are a 10. If you avoid the 0-rated player, your captain will be 25, because the 0 and 55 are going to be on the same team. Avoiding 0-rated players increases your odds of being on the team with the weaker captain. Most people prefer to be on the team with the stronger captain all other things being equal.
+
+If instead you are the 55 and avoid the 0 player, one combo might be
+55, 10, 10
+0, 25, 25
+The team rating difference is too large and so it would give a high penalty and not be allowed. Breaking the avoid is a smaller penalty than the team rating difference being extremely large.
