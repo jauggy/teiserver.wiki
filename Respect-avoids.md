@@ -28,6 +28,6 @@ No. Imagine a lobby with the following players
 Assume you are a 10. If you avoid the 0-rated player, your captain will be 25, because the 0 and 55 are going to be on the same team. Avoiding 0-rated players increases your odds of being on the team with the weaker captain. Most people prefer to be on the team with the stronger captain all other things being equal.
 
 If instead you are the 55 and avoid the 0 player, one combo might be
-55, 10, 10
-0, 25, 25
+* Team 1: 55, 10, 10
+* Team 2: 0, 25, 25
 The team rating difference is too large and so it would give a high penalty and not be allowed. Breaking the avoid is a smaller penalty than the team rating difference being extremely large.
