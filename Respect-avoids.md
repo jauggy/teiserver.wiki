@@ -8,7 +8,7 @@ After balancing use `$explain` to view logs. If the broken avoid penalty is 0, i
 There is a limit to the number of avoids that will be considered. See below.
 
 ## Per lobby avoid limits
-7v7 or more: The algo will pull the 7 oldest avoids from the database (that are relevant to this lobby - avoids related to people who are not in lobby do not count). However, for every two players in parties, the number avoids pulled will be reduced by one to a minimum of 1.
+7v7 or more: The algo will pull the 7 oldest avoids from the database (that are relevant to this lobby - avoids related to people who are not in lobby do not count). However, for every two players in parties, the number of avoids pulled will be reduced by one to a minimum of 1.
 
 6v6 or less: No lobby limit (but there will still be per player avoid limits)
 
