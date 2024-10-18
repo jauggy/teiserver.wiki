@@ -7,6 +7,14 @@ After balancing use `$explain` to view logs. If the broken avoid penalty is 0, i
 
 There is a limit to the number of avoids that will be considered. See below.
 
+## How do I avoid someone?
+### Via website
+https://server4.beyondallreason.info/account/relationship/search
+Search for the user then see profile. Then press the avoid button. You can also press the ignore button to mute them in lobby. 
+
+### Via chobby
+Right click their name then choose ignore. Then right click their name again and choose avoid. In Chobby you are forced to ignore someone if you want to avoid them.
+
 ## Per lobby avoid limits
 7v7 or more: The algo will pull the 7 oldest avoids from the database (that are relevant to this lobby - avoids related to people who are not in lobby do not count). However, for every two players in parties, the number of avoids pulled will be reduced by one to a minimum of 1.
 
