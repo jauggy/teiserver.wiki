@@ -10,7 +10,8 @@ There is a limit to the number of avoids that will be considered. See below.
 ## How do I avoid someone?
 ### Via website
 https://server4.beyondallreason.info/account/relationship/search
-Search for the user then see profile. Then press the avoid button. You can also press the ignore button to mute them in lobby. 
+
+Search for the user then see their profile. Then press the avoid button. You can also press the ignore button to mute them in lobby. 
 
 ### Via chobby
 Right click their name then choose ignore. Then right click their name again and choose avoid. In Chobby you are forced to ignore someone if you want to avoid them.
