@@ -49,4 +49,4 @@ If instead you are the 55 and avoid the 0 player, one combo might be
 The team rating difference is too large and so it would give a high penalty and not be allowed. Breaking the avoid is a smaller penalty than the team rating difference being extremely large.
 
 ## What is the difference between avoid and block?
-If 60% or 8 players in lobby are blocking someone then that player cannot join the lobby. Avoids have no effect on whether someone can join the lobby or play. Blocks do everything avoids can do, but is more harsh.
+If 60% or 8 players in the lobby are blocking someone then that player cannot join the lobby. Avoids have no effect on whether someone can join the lobby or play. Blocks do everything avoids can do, but are more harsh.
