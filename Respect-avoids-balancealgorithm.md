@@ -23,7 +23,7 @@ Right click their name then choose ignore. Then right click their name again and
 
 6v6 or less: No lobby limit (but there will still be per player avoid limits)
 
-Note that pulling your avoid from the database means that it will be considered, however, it will only be respected if it can support parties and have teams that are close in rating.
+Note that pulling your avoid from the database means that it will be considered, however, it will only be respected if it keep teams ratings close.
 
 ## Per player avoid limits
 When pulling avoids from the database, only your oldest two avoids containing relevant players in the lobby will be pulled.
