@@ -19,6 +19,8 @@ Search for the user then see their profile. Then press the avoid button. You can
 Right click their name then choose ignore. Then right click their name again and choose avoid. In Chobby you are forced to ignore someone if you want to avoid them.
 
 ## Per lobby avoid limits
+When pulling avoids from the database, the amount of avoids pulled will be limited for lobbies containing many players (for performance reasons).
+
 7v7 or more: The algo will pull the 7 oldest avoids from the database (that are relevant to this lobby - avoids related to people who are not in lobby do not count). However, for every two players in parties, the number of avoids pulled will be reduced by one to a minimum of 1.
 
 6v6 or less: No lobby limit (but there will still be per player avoid limits)
@@ -45,3 +47,6 @@ If instead you are the 55 and avoid the 0 player, one combo might be
 * Team 2: 0, 25, 25
 
 The team rating difference is too large and so it would give a high penalty and not be allowed. Breaking the avoid is a smaller penalty than the team rating difference being extremely large.
+
+## What is the difference between avoid and block?
+If 60% or 8 players in lobby are blocking someone then that player cannot join the lobby. Avoids have no effect on whether someone can join the lobby or play. Blocks do everything avoids can do, but is more harsh.
