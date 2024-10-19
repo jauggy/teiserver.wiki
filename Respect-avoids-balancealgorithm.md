@@ -5,7 +5,9 @@ $balancealgorithm respect_avoids
 ```
 After balancing use `$explain` to view logs. If the broken avoid penalty is 0, it means that all avoids considered were respected.
 
-There is a limit to the number of avoids that will be considered. See below.
+If an avoid was considered it means it was pulled from the database. However, it is not guaranteed to be respected by the algorithm will try.
+
+There is a limit to the number of avoids that will be considered. See below. 
 
 ## How do I avoid someone?
 ### Via website
