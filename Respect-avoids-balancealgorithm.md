@@ -50,3 +50,6 @@ The team rating difference is too large and so it would give a high penalty and 
 
 ## What is the difference between avoid and block?
 If 60% or 8 players in the lobby are blocking someone then that player cannot join the lobby. Avoids have no effect on whether someone can join the lobby or play. Blocks do everything avoids can do, but are more harsh.
+
+# Where do I leave feedback?
+https://ptb.discord.com/channels/549281623154229250/1297988341756596314
