@@ -1,7 +1,7 @@
 # How to test
-You need to be boss. In the future this algorithm will be voteable.
+Run the command below in a lobby. If you are boss it will succeed automatically. If you are not boss, it will go through a vote.
 ```
-$balancealgorithm respect_avoids
+!balancealgorithm respect_avoids
 ```
 After balancing use `$explain` to view logs. If the broken avoid penalty is 0, it means that all avoids considered were respected.
 
