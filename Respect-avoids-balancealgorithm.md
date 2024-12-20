@@ -36,6 +36,13 @@ Avoids that are not older than 2 hours will be ignored to prevent people trying 
 ## Newish players have avoid immunity
 Newish players (high uncertainty) are avoid immune. Newish players will be evenly distributed across teams and to guarantee this, avoids will have no effect on them. 
 
+## Avoids will not be respected if it results in extremely large team rating diffs
+The algorithm is going to be trying to do this in order of importance:
+1. Ensure team rating difference is not extremely large. Extremely large difference is defined as 10 points or 5% of team rating (whichever is larger).
+2. Keep parties together.
+3. Respect avoids.
+4. Keep team ratings close and keep captain ratings close.
+
 ## Won't people gain advantage by avoiding 0-rated players?
 No. Imagine a lobby with the following players
 55, 0, 25, 25, 10, 10
