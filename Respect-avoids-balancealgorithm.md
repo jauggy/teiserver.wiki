@@ -3,6 +3,10 @@ Run the command below in a lobby. If you are boss it will succeed automatically.
 ```
 !balancealgorithm respect_avoids
 ```
+You can also use `$` instead of `!` but this will only work if you are boss:
+```
+$balancealgorithm respect_avoids
+```
 After balancing use `$explain` to view logs. If the broken avoid penalty is 0, it means that all avoids considered were respected.
 
 If an avoid was considered it means it was pulled from the database. However, it is not guaranteed to be respected by the algorithm but it will try. Parties and avoids will be ignored if it would result in large team rating differences. Also respecting avoids have less importance than respecting parties.
