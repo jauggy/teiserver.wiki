@@ -20,7 +20,7 @@ https://server4.beyondallreason.info/account/relationship/search
 Search for the user then see their profile. Then press the avoid button. You can also press the ignore button to mute them in lobby. 
 
 ### Via chobby
-Right click their name then choose ignore. Then right click their name again and choose avoid. In Chobby you are forced to ignore someone if you want to avoid them.
+Right click their name then choose ignore. Then right click their name again and choose avoid. In Chobby you are forced to ignore someone if you want to avoid them. This will only ignore their message in lobby and NOT in game. In-game muting is completely separate. (Ctrl+click their name in player list for in-game mute).
 
 ## Per lobby avoid limits
 When pulling avoids from the database, the amount of avoids pulled will be limited for lobbies containing many players (for performance reasons).
