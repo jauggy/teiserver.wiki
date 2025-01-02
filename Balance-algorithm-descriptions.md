@@ -26,3 +26,6 @@ New players are seen as the worst in the lobby and teams will always pick them l
 ### auto
 
 This algorithm will choose split_noobs algorithm if there is at least one high uncertainty player in lobby or at least three parties. Otherwise it will use loser_picks algorithm.
+
+### default
+The algorithm chosen by the server admin which can be one of the other listed algorithms.
