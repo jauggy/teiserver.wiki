@@ -1,5 +1,5 @@
 ### respect_avoids
-1. This balancer will try and do many things in this order of importance:
+This balancer will try and do many things in this order of importance:
 1. Ensure the team rating difference isn’t extremely large (within 10 points or 5%).
 1. Keep parties together.
 1. Respect avoids.
