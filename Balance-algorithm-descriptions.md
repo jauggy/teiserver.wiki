@@ -19,9 +19,7 @@ Parties will be kept so long as a counter party of similar rating and standard d
 
 ### split_noobs 
 
-New players are seen as the worst in the lobby and teams will always pick them last. New players are defined as those having uncertainty higher than 6.65.
-
-Parties will be kept so long as team rating difference is close and standard deviation is close.
+New players are seen as the worst in the lobby and teams will always pick them last. New players are defined as those having uncertainty higher than 6.65. Parties will be kept so long as team rating difference is close and standard deviation is close.
 
 
 
