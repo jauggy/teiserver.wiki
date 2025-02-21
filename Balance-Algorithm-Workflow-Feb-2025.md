@@ -33,7 +33,7 @@ Balance algorithm chosen: `respect_avoids`
 First set aside any noobs not in a party. Next go through every combination and score it and pick the combination with the lower score.
 
 ```
-Score = Extreme rating diff penalty + Broken party penalty + Broken avoid penalty + Captain diff penalty + Rating diff penalty + 
+Score = Extreme rating diff penalty + Broken party penalty + Broken avoid penalty + Captain diff penalty + Rating diff penalty 
 Extreme rating diff penalty = 0 if team ratings are within 10 points or 5%. Otherwise 10,000.
 Broken party penalty = 1,000 * number of broken parties
 Broken avoid penalty = 10 * number of broken avoids
