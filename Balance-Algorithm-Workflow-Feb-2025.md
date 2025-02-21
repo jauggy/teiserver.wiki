@@ -13,7 +13,7 @@ First, set any noobs aside _(Noobs are defined [below](https://github.com/jauggy
 ## There is at least one OP party
 Balance algorithm chosen: `split_noobs`
 
-An OP party is defined as a party with the two best players in the match.
+An OP party is defined as a party with that contains the two best players in the match.
 
 First set aside any noobs not in a party. Next go through every combination and score it and pick the combination with the lowest score.
 ```
