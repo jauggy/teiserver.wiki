@@ -1,14 +1,14 @@
 The default balance algorithm `auto` will pick another algorithm based on the circumstance
 
-# There are no parties and no noobs
+## There are no parties and no noobs
 Balance algorithm chosen: `loser_picks`
 The team with the lowest rating drafts the best player. Repeat until all players are drafted
 
-# There are no parties, no avoids, and at least one noob 
+## There are no parties, no avoids, and at least one noob 
 Balance algorithm chosen: `respect_avoids`
 Set the noobs aside. The team with the least players (or lowest rating if tied) drafts the best player. Repeat until all experienced players are drafted. Next teams will draft the noobs preferring lower uncertainty. 
 
-# There is at least one OP party
+## There is at least one OP party
 Balance algorithm chosen: `split_noobs`
 An OP party is defined as a party with the two best players.
 
