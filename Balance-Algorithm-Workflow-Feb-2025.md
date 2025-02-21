@@ -28,7 +28,7 @@ Values for party importance and s.d. importance can be viewed in the [code](http
 
 Finally, draft remaining noobs preferring lower uncertainty.
 
-This algorithm will break parties if it cannot find a combination where team ratings and s.d. are close.
+_This algorithm will break parties if it cannot find a combination where team ratings and s.d. are close._
 
 ## There is at least one party or one avoid and no OP parties
 Balance algorithm chosen: `respect_avoids`
@@ -47,7 +47,7 @@ Rating diff penalty = Difference of team ratings
 
 Finally, draft remaining noobs preferring lower uncertainty.
 
-This algorithm will break parties if it cannot find a combination where team ratings are close. But it doesn't care about team s.d.
+_This algorithm will break parties if it cannot find a combination where team ratings are close. But it doesn't care about team s.d._
 
 # Definitions
 ## Noob
