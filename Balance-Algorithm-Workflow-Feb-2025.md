@@ -23,6 +23,8 @@ Broken party penalty = num broken parties * party importance
 Standard deviation penalty = difference in team s.d. * s.d. importance
 ```
 
+Values for party importance and s.d. importance are here: https://github.com/beyond-all-reason/teiserver/blob/master/lib/teiserver/battle/balance/brute_force.ex
+
 Finally, draft remaining noobs preferring lower uncertainty.
 
 # There is at least one party or one avoid and no op parties
