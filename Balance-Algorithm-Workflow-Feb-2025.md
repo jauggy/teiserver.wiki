@@ -18,6 +18,7 @@ An OP party is defined as a party with the two best players in the match.
 First set aside any noobs not in a party. Next go through every combination and score it and pick the combination with the lower score.
 ```
 Score = Rating diff penalty + broken party penalty + standard deviation penalty
+
 Rating diff penalty = difference in team ratings
 Broken party penalty = num broken parties * party importance
 Standard deviation penalty = difference in team s.d. * s.d. importance
@@ -34,6 +35,7 @@ First set aside any noobs not in a party. Next go through every combination and 
 
 ```
 Score = Extreme rating diff penalty + Broken party penalty + Broken avoid penalty + Captain diff penalty + Rating diff penalty 
+
 Extreme rating diff penalty = 0 if team ratings are within 10 points or 5%. Otherwise 10,000.
 Broken party penalty = 1,000 * number of broken parties
 Broken avoid penalty = 10 * number of broken avoids
