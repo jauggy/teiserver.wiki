@@ -6,7 +6,7 @@ Balance algorithm chosen: `loser_picks`
 The team with the lowest rating drafts the best player. Repeat until all players are drafted.
 
 ## There are no parties, no avoids, and at least one noob 
-Balance algorithm chosen: `respect_avoids`
+Balance algorithm chosen: `respect_avoids` or `split_noobs` (they both behave the same in this case)
 
 Set the noobs aside. The team with the least players (or lowest rating if tied) drafts the best player. Repeat until all experienced players are drafted. Finally, teams will draft the remaining noobs preferring lower uncertainty. 
 
