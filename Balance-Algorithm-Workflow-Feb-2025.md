@@ -1,0 +1,42 @@
+The default balance algorithm `auto` will pick another algorithm based on the circumstance
+
+# There are no parties and no noobs
+Balance algorithm chosen: `loser_picks`
+The team with the lowest rating drafts the best player. Repeat until all players are drafted
+
+# There are no parties, no avoids, and at least one noob 
+Balance algorithm chosen: `respect_avoids`
+Set the noobs aside. The team with the least players (or lowest rating if tied) drafts the best player. Repeat until all experienced players are drafted. Next teams will draft the noobs preferring lower uncertainty. 
+
+# There is at least one OP party
+Balance algorithm chosen: `split_noobs`
+An OP party is defined as a party with the two best players.
+
+First set aside any noobs not in a party. Next go through every combination and score it and pick the combination with the lower score.
+```
+Score = Rating diff penalty + broken party penalty + standard deviation penalty
+Rating diff penalty = difference in team ratings
+Broken party penalty = num broken parties * party importance
+Standard deviation penalty = difference in team s.d. * s.d. importance
+```
+
+Finally, draft remaining noobs preferring lower uncertainty.
+
+# There is at least one party or one avoid and no op parties
+Balance algorithm chosen: `respect_avoids`
+First set aside any noobs not in a party. Next go through every combination and score it and pick the combination with the lower score.
+
+```
+Score = Extreme rating diff penalty + Broken party penalty + Broken avoid penalty + Captain diff penalty + Rating diff penalty + 
+Extreme rating diff penalty = 0 if team ratings are within 10 points or 5%. Otherwise 10,000.
+Broken party penalty = 1,000 * number of broken parties
+Broken avoid penalty = 10 * number of broken avoids
+Captain diff penalty = Difference of captain ratings
+Rating diff penalty = Difference of team ratings
+```
+
+Finally, draft remaining noobs preferring lower uncertainty.
+
+# Definitions
+## Noob
+A player that is one, two or three chevs that has a high uncertainty. The cutoff is 6.65 uncertainty. 
