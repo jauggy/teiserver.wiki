@@ -13,7 +13,7 @@ Set the noobs aside. The team with the least players (or lowest rating if tied) 
 ## There is at least one OP party
 Balance algorithm chosen: `split_noobs`
 
-An OP party is defined as a party with the two best players.
+An OP party is defined as a party with the two best players in the match.
 
 First set aside any noobs not in a party. Next go through every combination and score it and pick the combination with the lower score.
 ```
