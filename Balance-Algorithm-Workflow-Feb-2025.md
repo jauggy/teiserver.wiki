@@ -3,14 +3,12 @@ The default balance algorithm `auto` will pick another algorithm based on the ci
 ## There are no parties and no noobs
 Balance algorithm chosen: `loser_picks`
 
-_"Noobs" are defined [below](https://github.com/jauggy/teiserver/wiki/Balance-Algorithm-Workflow-Feb-2025#noob)_
-
 The team with the lowest rating drafts the best player. Repeat until all players are drafted.
 
 ## There are no parties, no avoids, and at least one noob 
 Balance algorithm chosen: `respect_avoids` or `split_noobs` (they both behave the same in this case)
 
-Set the noobs aside. The team with the least players (or lowest rating if tied) drafts the best player. Repeat until all experienced players are drafted. Finally, teams will draft the remaining noobs preferring lower uncertainty. 
+Set the noobs aside (Noobs are defined [below](https://github.com/jauggy/teiserver/wiki/Balance-Algorithm-Workflow-Feb-2025#noob)). The team with the least players (or lowest rating if tied) drafts the best player. Repeat until all experienced players are drafted. Finally, teams will draft the remaining noobs preferring lower uncertainty. 
 
 ## There is at least one OP party
 Balance algorithm chosen: `split_noobs`
