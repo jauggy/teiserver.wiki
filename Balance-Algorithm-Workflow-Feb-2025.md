@@ -29,6 +29,7 @@ Finally, draft remaining noobs preferring lower uncertainty.
 
 # There is at least one party or one avoid and no OP parties
 Balance algorithm chosen: `respect_avoids`
+
 First set aside any noobs not in a party. Next go through every combination and score it and pick the combination with the lower score.
 
 ```
