@@ -3,7 +3,7 @@ The default balance algorithm `auto` will pick another algorithm based on the ci
 ## There are no parties and no noobs
 Balance algorithm chosen: `loser_picks`
 
-The team with the lowest rating drafts the best player. Repeat until all players are drafted
+The team with the lowest rating drafts the best player. Repeat until all players are drafted.
 
 ## There are no parties, no avoids, and at least one noob 
 Balance algorithm chosen: `respect_avoids`
