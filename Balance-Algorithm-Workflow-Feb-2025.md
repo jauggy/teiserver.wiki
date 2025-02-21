@@ -3,7 +3,7 @@ The default balance algorithm `auto` will pick another algorithm based on the ci
 ## There are no parties and no noobs
 Balance algorithm chosen: `loser_picks`
 
-_"Noobs" are defined [below](https://github.com/beyond-all-reason/teiserver/blob/master/lib/teiserver/battle/balance/brute_force.ex)_
+_"Noobs" are defined [below](https://github.com/jauggy/teiserver/wiki/Balance-Algorithm-Workflow-Feb-2025#noob)_
 
 The team with the lowest rating drafts the best player. Repeat until all players are drafted.
 
