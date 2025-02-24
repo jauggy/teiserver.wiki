@@ -1,4 +1,4 @@
-The default balance algorithm `auto` will pick another algorithm based on the circumstance
+The default balance algorithm `auto` will pick another algorithm based on the circumstance.
 
 ## There are no parties and no noobs
 Balance algorithm chosen: `loser_picks`
