@@ -58,7 +58,7 @@ A player that is one, two or three chevs that has a high uncertainty. The cutoff
 Party that contains the two best players in the match.
 
 ## Avoids
-There are some restrictions on what avoids will be pulled from the database. If you want a full explanation see [here](https://github.com/jauggy/teiserver/wiki/Respect-avoids-balancealgorithm).
+You can avoid people via chobby or the website. There are some restrictions on what avoids will be pulled from the database. If you want a full explanation see [here](https://github.com/jauggy/teiserver/wiki/Respect-avoids-balancealgorithm).
 
 # Appendix
 ## Combinations
