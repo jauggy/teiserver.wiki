@@ -29,7 +29,7 @@ Values for importance can be viewed in the [code](https://github.com/beyond-all-
 
 Finally, draft remaining noobs preferring lower uncertainty.
 
-_This algorithm will break parties if it cannot find a combination where team ratings and team s.d. are close._
+_This algorithm will break parties if it cannot find a combination where team ratings, captain ratings, and team s.d. are close._
 
 ## There is at least one party or one avoid and no OP parties
 Balance algorithm chosen: `respect_avoids`
