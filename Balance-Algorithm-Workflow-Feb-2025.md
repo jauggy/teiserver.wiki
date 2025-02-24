@@ -51,14 +51,14 @@ Finally, draft remaining noobs preferring lower uncertainty.
 _This algorithm will break parties if it cannot find a combination where team ratings are close. But it doesn't care about team s.d._
 
 # Definitions
+## Avoids
+You can avoid people via chobby or the website. There are some restrictions on what avoids will be pulled from the database. If you want a full explanation see [here](https://github.com/jauggy/teiserver/wiki/Respect-avoids-balancealgorithm).
+
 ## Noob
 A player that is one, two or three chevs that has a high uncertainty. The cutoff is 6.65 uncertainty. 
 
 ## OP Party
 Party that contains the two best players in the match.
-
-## Avoids
-You can avoid people via chobby or the website. There are some restrictions on what avoids will be pulled from the database. If you want a full explanation see [here](https://github.com/jauggy/teiserver/wiki/Respect-avoids-balancealgorithm).
 
 # Appendix
 ## Combinations
