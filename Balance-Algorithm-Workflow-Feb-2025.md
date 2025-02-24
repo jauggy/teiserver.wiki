@@ -57,6 +57,9 @@ A player that is one, two or three chevs that has a high uncertainty. The cutoff
 ## OP Party
 Party that contains the two best players in the match.
 
+## Avoids
+There are some restrictions on what avoids will be pulled from the database. If you want a full explanation see [here](https://github.com/jauggy/teiserver/wiki/Respect-avoids-balancealgorithm).
+
 # Appendix
 ## Combinations
 `respect_avoids` and `split_noobs` will go through every possible combination if the number of players involved is <=14. If there are more than this number it will create a group of 14 players and set aside the rest. It will go through the combinations for the size 14 group then draft the remaining players. For creating the group of 14 players it will choose the most impactful players i.e. those in parties/avoids and have higher rating.
