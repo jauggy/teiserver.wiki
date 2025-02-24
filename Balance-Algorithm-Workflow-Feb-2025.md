@@ -25,7 +25,7 @@ Standard deviation penalty = difference in team s.d. * s.d. importance
 Captain diff penalty = difference in captain ratings * captain importance
 ```
 
-Values for party importance and s.d. importance can be viewed in the [code](https://github.com/beyond-all-reason/teiserver/blob/master/lib/teiserver/battle/balance/brute_force.ex).
+Values for importance can be viewed in the [code](https://github.com/beyond-all-reason/teiserver/blob/master/lib/teiserver/battle/balance/brute_force.ex).
 
 Finally, draft remaining noobs preferring lower uncertainty.
 
