@@ -17,11 +17,12 @@ An OP party is defined as a party with that contains the two best players in the
 
 First set aside any noobs not in a party. Next go through every combination and score it and pick the combination with the lowest score.
 ```
-Score = Rating diff penalty + broken party penalty + standard deviation penalty
+Score = Rating diff penalty + broken party penalty + standard deviation penalty + captain diff penalty
 
 Rating diff penalty = difference in team ratings
 Broken party penalty = num broken parties * party importance
 Standard deviation penalty = difference in team s.d. * s.d. importance
+Captain diff penalty = difference in captain ratings * captain importance
 ```
 
 Values for party importance and s.d. importance can be viewed in the [code](https://github.com/beyond-all-reason/teiserver/blob/master/lib/teiserver/battle/balance/brute_force.ex).
